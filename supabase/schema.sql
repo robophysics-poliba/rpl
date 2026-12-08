@@ -14,7 +14,7 @@ create table if not exists public.people (
   slug        text not null unique,
   name        text not null,
   role        text not null,
-  role_group  text not null check (role_group in ('pi', 'researchers', 'phd', 'students', 'spinoff', 'visitors', 'alumni')),
+  role_group  text not null check (role_group in ('pi', 'researchers', 'phd', 'students', 'spinoff', 'visitors', 'collaborators', 'alumni')),
   bio         text not null default '',
   photo_url   text,
   photo_label text not null default 'Portrait photo',
@@ -103,7 +103,7 @@ alter table public.people add column if not exists country text;
 -- per OmniGrasp, ospitata nel laboratorio).
 alter table public.people drop constraint if exists people_role_group_check;
 alter table public.people add constraint people_role_group_check
-  check (role_group in ('pi', 'researchers', 'phd', 'students', 'spinoff', 'visitors', 'alumni'));
+  check (role_group in ('pi', 'researchers', 'phd', 'students', 'spinoff', 'visitors', 'collaborators', 'alumni'));
 
 -- news: galleria di foto e link al post di origine.
 alter table public.news add column if not exists gallery      jsonb not null default '[]'::jsonb;

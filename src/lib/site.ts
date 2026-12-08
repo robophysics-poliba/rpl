@@ -112,6 +112,7 @@ export const roleGroups = [
   { key: "students", label: "Students" },
   { key: "spinoff", label: "Spin-off OmniGrasp" },
   { key: "visitors", label: "Visitors" },
+  { key: "collaborators", label: "Collaborators" },
   { key: "alumni", label: "Alumni" },
 ] as const;
 
