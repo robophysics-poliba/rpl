@@ -5,6 +5,7 @@ export type RoleGroup =
   | "students"
   | "spinoff"
   | "visitors"
+  | "collaborators"
   | "alumni";
 
 export type Person = {

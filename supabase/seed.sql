@@ -5,7 +5,7 @@
 
 -- ----------------------------------------------------------------- people --
 -- Usciti dal gruppo: la seed è rieseguibile, quindi vanno tolti esplicitamente.
-delete from public.people where slug in ('gabriele-pupillo', 'gennaro-vitucci', 'phd-slot', 'alumni-slot-1', 'alumni-slot-2', 'visitor-slot-1', 'visitor-slot-2');
+delete from public.people where slug in ('gabriele-pupillo', 'phd-slot', 'alumni-slot-1', 'alumni-slot-2', 'visitor-slot-1', 'visitor-slot-2');
 
 insert into public.people (slug, name, role, role_group, bio, photo_url, photo_label, country, profile_url, sort_order) values
   ('vito-cacucciolo', 'Vito Cacucciolo', 'Principal Investigator', 'pi',
@@ -80,6 +80,10 @@ insert into public.people (slug, name, role, role_group, bio, photo_url, photo_l
   ('shinnoyo-yamada', 'Shinnoyo Yamada', 'Visiting Researcher', 'visitors',
    $t$Visiting from Waseda University, from 1 September to 29 November 2026.$t$,
    '/people/silhouette-man.jpg', 'Portrait not yet available', 'JP', null, 120),
+
+  ('gennaro-vitucci', 'Gennaro Vitucci', 'Senior Researcher', 'collaborators',
+   $t$Senior Researcher on continuum mechanics and active structures. Affiliated to DICATECH-Poliba. RoboFluid collaborator.$t$,
+   '/people/gennaro-vitucci.jpg', 'Portrait photo', null, null, 125),
 
   -- TODO: anni nel laboratorio e posizione attuale da aggiungere alla bio.
   ('paolo-di-molfetta', 'Paolo Di Molfetta', 'MSc Student', 'alumni',
